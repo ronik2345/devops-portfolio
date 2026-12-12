@@ -1,3 +1,0 @@
-# DevOps Portfolio
-
-## Ron Barmapov
