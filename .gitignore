@@ -1,0 +1,92 @@
+# The repo currently holds only docs, so this covers the tooling a DevOps
+# portfolio typically grows into. Trim sections that never get used.
+
+# --- Secrets and credentials (never commit these) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+*.kubeconfig
+kubeconfig
+.vault-token
+credentials
+credentials.json
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# --- Terraform / OpenTofu ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+*.tfplan
+.terragrunt-cache/
+
+# --- Ansible ---
+*.retry
+.ansible/
+
+# --- Kubernetes / Helm ---
+charts/*.tgz
+**/charts/*.tgz
+
+# --- Docker ---
+docker-compose.override.yml
+
+# --- Vagrant ---
+.vagrant/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- Go ---
+/bin/
+*.test
+*.out
+
+# --- Logs and temp files ---
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors / IDEs ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
